@@ -1,0 +1,146 @@
+[
+  {
+    "id": "segment-001",
+    "exposure": 5306,
+    "signal": 0.408,
+    "urgency": 8
+  },
+  {
+    "id": "segment-002",
+    "exposure": 15753,
+    "signal": 0.492,
+    "urgency": 4
+  },
+  {
+    "id": "segment-003",
+    "exposure": 27105,
+    "signal": 0.201,
+    "urgency": 2
+  },
+  {
+    "id": "segment-004",
+    "exposure": 11052,
+    "signal": 0.822,
+    "urgency": 5
+  },
+  {
+    "id": "segment-005",
+    "exposure": 32560,
+    "signal": 0.402,
+    "urgency": 4
+  },
+  {
+    "id": "segment-006",
+    "exposure": 73151,
+    "signal": 0.78,
+    "urgency": 6
+  },
+  {
+    "id": "segment-007",
+    "exposure": 4646,
+    "signal": 0.372,
+    "urgency": 3
+  },
+  {
+    "id": "segment-008",
+    "exposure": 49261,
+    "signal": 0.451,
+    "urgency": 8
+  },
+  {
+    "id": "segment-009",
+    "exposure": 58413,
+    "signal": 0.229,
+    "urgency": 3
+  },
+  {
+    "id": "segment-010",
+    "exposure": 14167,
+    "signal": 0.527,
+    "urgency": 2
+  },
+  {
+    "id": "segment-011",
+    "exposure": 41294,
+    "signal": 0.856,
+    "urgency": 5
+  },
+  {
+    "id": "segment-012",
+    "exposure": 54232,
+    "signal": 0.828,
+    "urgency": 5
+  },
+  {
+    "id": "segment-013",
+    "exposure": 74298,
+    "signal": 0.699,
+    "urgency": 5
+  },
+  {
+    "id": "segment-014",
+    "exposure": 45851,
+    "signal": 0.127,
+    "urgency": 6
+  },
+  {
+    "id": "segment-015",
+    "exposure": 11919,
+    "signal": 0.847,
+    "urgency": 7
+  },
+  {
+    "id": "segment-016",
+    "exposure": 66315,
+    "signal": 0.502,
+    "urgency": 5
+  },
+  {
+    "id": "segment-017",
+    "exposure": 84286,
+    "signal": 0.614,
+    "urgency": 2
+  },
+  {
+    "id": "segment-018",
+    "exposure": 55049,
+    "signal": 0.812,
+    "urgency": 9
+  },
+  {
+    "id": "segment-019",
+    "exposure": 48678,
+    "signal": 0.131,
+    "urgency": 3
+  },
+  {
+    "id": "segment-020",
+    "exposure": 4349,
+    "signal": 0.681,
+    "urgency": 2
+  },
+  {
+    "id": "segment-021",
+    "exposure": 81642,
+    "signal": 0.276,
+    "urgency": 5
+  },
+  {
+    "id": "segment-022",
+    "exposure": 75175,
+    "signal": 0.626,
+    "urgency": 7
+  },
+  {
+    "id": "segment-023",
+    "exposure": 73516,
+    "signal": 0.756,
+    "urgency": 6
+  },
+  {
+    "id": "segment-024",
+    "exposure": 42616,
+    "signal": 0.764,
+    "urgency": 9
+  }
+]
